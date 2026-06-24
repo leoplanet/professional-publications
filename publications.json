@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mandarin-beyond-generalist",
+    "source": "The Mandarin",
+    "url": "https://www.themandarin.com.au/307286-beyond-the-generalist-building-sovereign-capability-in-the-age-of-transformation/",
+    "kind": "Published article",
+    "role": "Scyne Advisory partner content on sovereign public-sector transformation capability",
+    "selector": ".entry-content",
+    "title": "Beyond the generalist: Building sovereign capability in the age of transformation",
+    "description": "By focusing on sovereign data, ethical governance, and the \"Two-in-the-Box\" model, Scyne ensures the APS doesn't just survive the next wave of transformation\u2014it leads it.",
+    "date_raw": "2026-02-11T23:33:48+00:00",
+    "date_label": "2026-02-11",
+    "author": "Joshua Gliddon",
+    "local_image": "assets/mandarin-beyond-generalist.jpg",
+    "fetched_at": "2026-06-23"
+  },
+  {
+    "id": "consultancy-scyne-promotions",
+    "source": "Consultancy.com.au",
+    "url": "https://www.consultancy.com.au/news/11796/scyne-advisory-makes-series-of-senior-promotions-and-recruits",
+    "kind": "Media mention",
+    "role": "Promotion to managing director at Scyne Advisory",
+    "selector": ".news-content .text",
+    "title": "Scyne Advisory makes series of senior promotions and recruits",
+    "description": "Scyne Advisory has made several new appointments and managing director promotions across Australia.",
+    "date_raw": "2025-11-24T17:00:00Z",
+    "date_label": "2025-11-24",
+    "author": "",
+    "local_image": "assets/consultancy-scyne-promotions.jpg",
+    "fetched_at": "2026-06-23"
+  }
+]
